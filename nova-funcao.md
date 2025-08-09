@@ -1,0 +1,1 @@
+Foi criada uma nova função para a página
